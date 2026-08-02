@@ -1,0 +1,16 @@
+# Build output
+cg-shell
+main
+*.o
+*.out
+
+# Core dumps
+core
+core.*
+
+# Editor / OS cruft
+*.swp
+*~
+.DS_Store
+.vscode/
+.idea/
